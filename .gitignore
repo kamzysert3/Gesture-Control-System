@@ -1,0 +1,28 @@
+# Data and model artifacts
+gesture_data/
+dataset/
+gesture_model/
+gesture_model_full/
+
+# Python environment
+venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Packaging
+*.egg-info/
+*.egg
+*.whl
+
+# logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db

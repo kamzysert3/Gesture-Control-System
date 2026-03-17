@@ -1,0 +1,8 @@
+{
+  "idle": 0,
+  "open_palm": 1,
+  "swipe_down": 2,
+  "swipe_up": 3,
+  "swipe_left": 4,
+  "swipe_right": 5
+}
